@@ -2,6 +2,7 @@
 
 Cleaning and analysing the classic Titanic passenger data with Pandas to see what was linked to survival.
 
+
 ![Survival rate by class and sex](reports/figures/survival_by_class_and_sex.png)
 
 ## What this project covers
